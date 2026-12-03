@@ -4,6 +4,8 @@ AI Source Scraper is designed not only to collect cited web sources, but also to
 
 Each capture can therefore be read as both a source collection event and a documented research condition.
 
+> Provenance: this codebook documents the **modified v1.8 build** in this repository, based on the original *AI Source Scraper* by Janna Joceli Omena ([upstream](https://github.com/jannajoceli/ai-source-scraper), v1.7.0 baseline). See the [README](../README.md) for details.
+
 ## Visual schema
 
 ```mermaid
@@ -311,6 +313,6 @@ prompt_framing:
 
 ## Citation
 
-Omena, J. J. (2026). *AI Source Scraper* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20945556
+**Original software:** Omena, J. J. (2026). *AI Source Scraper* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20945556 — source: https://github.com/jannajoceli/ai-source-scraper
 
-Source: https://github.com/jannajoceli/ai-source-scraper
+**Modified version (v1.8.0):** Hou, S. (2026). *AI Source Scraper (modified version)* [Computer software]. https://github.com/SonghuaHou/ai-source-scraper-1.8.0 — based on the original software by Omena; the v1.8.0 changes were made by the maintainer of this repository.

@@ -1,10 +1,14 @@
 PRIVACY POLICY — AI SOURCE SCRAPER
 
-Last updated: 26 November 2026
-Developer: Janna Joceli Omena
+Last updated: 3 December 2026
+Developer of the modified version: Songhua Hou (GitHub: @SonghuaHou)
+Original developer: Janna Joceli Omena
 Contact: [your email]
-Extension: AI Source Scraper (Chrome Web Store / Firefox Add-ons)
-Source code: https://github.com/jannajoceli/ai-source-scraper
+Extension: AI Source Scraper (modified v1.8.0 build in this repository — userscript, console builds and browser extension)
+Source code (this modified version): https://github.com/SonghuaHou/ai-source-scraper-1.8.0
+Original source code: https://github.com/jannajoceli/ai-source-scraper
+
+This policy covers the modified v1.8.0 build in this repository, which is based on the original open-source AI Source Scraper by Janna Joceli Omena (upstream v1.7.0 baseline). The modifications are made independently and are not released or endorsed by the original author.
 
 
 1. OVERVIEW
@@ -49,5 +53,5 @@ If a future version of the extension ever changes these practices (for example, 
 
 6. CONTACT
 
-Questions about this policy or the extension: [your email], or open an issue at https://github.com/jannajoceli/ai-source-scraper/issues
+Questions about this policy or the modified build: [your email], or open an issue at https://github.com/SonghuaHou/ai-source-scraper-1.8.0/issues. For the original tool, see https://github.com/jannajoceli/ai-source-scraper/issues
 
