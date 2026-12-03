@@ -8,11 +8,9 @@ Each capture is a **run**: platform, prompt ID, prompt framing, run number, capt
 
 See [Research Design & Codebook in docs/RESEARCH-DESIGN.md](docs/RESEARCH-DESIGN.md).
 
-## About this repository — modified version / 版本说明
+## About this repository — modified version
 
 This repository is a **personal modified version** of the open-source *AI Source Scraper* created by **Janna Joceli Omena** ([upstream project](https://github.com/jannajoceli/ai-source-scraper)). It is based on the upstream **v1.7.0** release; the **v1.8.0** changes described here were made by **Songhua Hou ([@SonghuaHou](https://github.com/SonghuaHou))** and are **not** released or endorsed by the original author. The upstream MIT license and author credit are retained — see `LICENSE`.
-
-中文说明：本仓库是基于 Janna Joceli Omena 的开源项目 AI Source Scraper（上游 v1.7.0 版本）由本人（Songhua Hou）自行修改而来的版本；v1.8.0 的改动并非原作者发布，原作者署名与 MIT 许可证予以保留。
 
 Main modifications in this fork: DeepSeek support, a unified v2 run/source schema, full answer capture with citation-order tracking, extraction statuses, a manual verification view and report, and a rebuildable `src/` toolchain (`npm run build`, `npm test`) with a browser-extension build. See `CHANGELOG.md` for the full list. For issues specific to v1.8.0, please use this repository's issue tracker; for the original tool, refer to the upstream project.
 
@@ -107,7 +105,7 @@ For the panel walk-through, see the **[Quick Start](docs/QUICKSTART.md)**.
 | `marker_labels` | the marker numbers that pointed at this source, e.g. `1,3` |
 | `source_origin` | `answer`, `panel`, or `answer+panel` |
 | `extraction_method` | `anchor`, `citation_mark`, `text_fallback` |
-| `url` | full URL as shown (tracking params kept for provenance) |
+| `url` | full URL as shown (tracking params kept for reference) |
 | `url_is_inferred` | `1` if only a domain was displayed and the URL was reconstructed — verify manually |
 | `clean_url` | URL with `utm_*` / click IDs stripped — use for grouping and recurrence |
 | `hostname`, `domain` | host, registrable domain |

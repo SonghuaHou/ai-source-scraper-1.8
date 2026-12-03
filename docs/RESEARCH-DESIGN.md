@@ -4,7 +4,7 @@ AI Source Scraper is designed not only to collect cited web sources, but also to
 
 Each capture can therefore be read as both a source collection event and a documented research condition.
 
-> Provenance: this codebook documents the **modified v1.8 build** in this repository, based on the original *AI Source Scraper* by Janna Joceli Omena ([upstream](https://github.com/jannajoceli/ai-source-scraper), v1.7.0 baseline). See the [README](../README.md) for details.
+> About this codebook: it documents the **modified v1.8 build** in this repository, based on the original *AI Source Scraper* by Janna Joceli Omena ([upstream](https://github.com/jannajoceli/ai-source-scraper), v1.7.0 baseline). See the [README](../README.md) for details.
 
 ## Visual schema
 
@@ -253,7 +253,7 @@ capture can be identified and audited without the original browser session:
 Because a run always produces at least one CSV row, these statuses remain visible even
 when a capture yields zero sources.
 
-### Citation order and provenance
+### Citation order and source origin
 
 Each source records `citation_order` (order of first citation in the answer),
 `cited_in_answer` (1/0), `marker_labels` (the displayed marker numbers), `panel_rank`

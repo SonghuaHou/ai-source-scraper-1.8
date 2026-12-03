@@ -2,7 +2,7 @@
 
 This guide covers the v1.8 userscript: it captures the full AI answer, every visible citation and source metadata on **Claude, Gemini, ChatGPT and DeepSeek**, records the run's methodological metadata, and exports CSV/JSON with a manual-verification view.
 
-> This guide documents the **modified v1.8 build** in this repository, based on Janna Joceli Omena's original *AI Source Scraper* (upstream v1.7.0). See the [README](../README.md) for provenance and credits.
+> This guide documents the **modified v1.8 build** in this repository, based on Janna Joceli Omena's original *AI Source Scraper* (upstream v1.7.0). See the [README](../README.md) for details and credits.
 
 ## 1. Open an AI search response
 

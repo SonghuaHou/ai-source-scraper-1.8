@@ -2,7 +2,7 @@
 
 All notable changes to the AI Source Scraper are documented here.
 
-> **Provenance — modified version / 版本说明:** Entries from **v1.8.0** onward in this file describe changes made in this repository by **Songhua Hou ([@SonghuaHou](https://github.com/SonghuaHou))** on top of the original open-source *AI Source Scraper* by **Janna Joceli Omena** ([upstream](https://github.com/jannajoceli/ai-source-scraper)), using the upstream **v1.7.0** release as the baseline. They are **not** releases by the original author. Earlier entries (v1.2.0, v1.1.0) are inherited from the upstream project; the original MIT license and author credit are preserved in `LICENSE`.
+> **About this changelog — modified version:** Entries from **v1.8.0** onward in this file describe changes made in this repository by **Songhua Hou ([@SonghuaHou](https://github.com/SonghuaHou))** on top of the original open-source *AI Source Scraper* by **Janna Joceli Omena** ([upstream](https://github.com/jannajoceli/ai-source-scraper)), using the upstream **v1.7.0** release as the baseline. They are **not** releases by the original author. Earlier entries (v1.2.0, v1.1.0) are inherited from the upstream project; the original MIT license and author credit are preserved in `LICENSE`.
 
 ## v1.8.0 — 2026-11 (modified build, not an upstream release)
 
