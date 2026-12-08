@@ -10,12 +10,13 @@ See [Research Design & Codebook in docs/RESEARCH-DESIGN.md](docs/RESEARCH-DESIGN
 
 ## About this repository — modified version
 
-This repository is a **personal modified version** of the open-source *AI Source Scraper* created by **Janna Joceli Omena** ([upstream project](https://github.com/jannajoceli/ai-source-scraper)). It is based on the upstream **v1.7.0** release; the **v1.8.0** changes described here were made by **Songhua Hou ([@SonghuaHou](https://github.com/SonghuaHou))** and are **not** released or endorsed by the original author. The upstream MIT license and author credit are retained — see `LICENSE`.
+This repository is a **personal modified version** of the open-source *AI Source Scraper* created by **Janna Joceli Omena** ([upstream project](https://github.com/jannajoceli/ai-source-scraper)). It is based on the upstream **v1.7.0** release; the **v1.8.x** changes described here were made by **Songhua Hou ([@SonghuaHou](https://github.com/SonghuaHou))** and are **not** released or endorsed by the original author. The upstream MIT license and author credit are retained — see `LICENSE`.
 
-Main modifications in this fork: DeepSeek support, a unified v2 run/source schema, full answer capture with citation-order tracking, extraction statuses, a manual verification view and report, and a rebuildable `src/` toolchain (`npm run build`, `npm test`) with a browser-extension build. See `CHANGELOG.md` for the full list. For issues specific to v1.8.0, please use this repository's issue tracker; for the original tool, refer to the upstream project.
+Main modifications in this fork: DeepSeek support, a unified v2 run/source schema, full answer capture with citation-order tracking, extraction statuses, a manual verification view and report, and a rebuildable `src/` toolchain (`npm run build`, `npm test`) with a browser-extension build. See `CHANGELOG.md` for the full list. For issues specific to v1.8.x, please use this repository's issue tracker; for the original tool, refer to the upstream project.
 
 ## What's new in v1.8
 
+- **v1.8.1 — three more framing values**: `casual`, `serious` and `clinical` are now available in the **Framing** dropdown, in addition to `underspecified`, `program`, `anti_program` and `ambiguous`. They are stored in the same `prompt_framing` field; no schema change.
 - **DeepSeek support** — `.ds-markdown` answers, `.ds-markdown-cite` citation marks, the "Search Results" panel, Chinese/English search evidence ("已阅读 N 个网页", "Read N web pages").
 - **One unified schema** across all four platforms — the same run fields and source fields everywhere, so files merge cleanly.
 - **Full response capture** — the answer text (verbatim as displayed) plus sanitised HTML, stored per run.
@@ -83,7 +84,7 @@ For the panel walk-through, see the **[Quick Start](docs/QUICKSTART.md)**.
 | `capture_mode` | `longitudinal` / `comparative` |
 | `prompt_condition` | `isolated` / `initial` / `follow_up` |
 | `search_condition` | `ai_search` / `agentic_ai_search` |
-| `prompt_framing` | `underspecified` / `program` / `anti_program` / `ambiguous` |
+| `prompt_framing` | `underspecified` / `program` / `anti_program` / `ambiguous` / `casual` / `serious` / `clinical` |
 | `extraction_status` | see status table below |
 | `extraction_detail` | human-readable explanation of the status |
 | `answer_captured`, `answer_chars` | whether/how much answer text was captured |
@@ -169,7 +170,7 @@ sources panel-only (never cited in the answer): 3
 ```json
 {
   "schema": "ai-source-scraper/v2",
-  "generator": "AI Source Scraper 1.8.0",
+  "generator": "AI Source Scraper 1.8.1",
   "exported_at": "2026-11-26T22:12:00.000Z",
   "run_count": 2,
   "runs": [{
@@ -227,4 +228,4 @@ Downloads go through a Blob; if a strict CSP blocks it, the CSV is copied to the
 
 **Original software:** Omena, J. J. (2026). *AI Source Scraper* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20945556 — upstream source: https://github.com/jannajoceli/ai-source-scraper
 
-**Modified version (v1.8.0):** Hou, S. (2026). *AI Source Scraper (modified version)* [Computer software]. https://github.com/SonghuaHou/ai-source-scraper-1.8.0 — based on the original software by Omena; the changes in v1.8.0 were made by the maintainer of this repository.
+**Modified version (v1.8.1):** Hou, S. (2026). *AI Source Scraper (modified version)* [Computer software]. https://github.com/SonghuaHou/ai-source-scraper-1.8.0 — based on the original software by Omena; the changes in v1.8.x were made by the maintainer of this repository.

@@ -4,6 +4,19 @@ All notable changes to the AI Source Scraper are documented here.
 
 > **About this changelog — modified version:** Entries from **v1.8.0** onward in this file describe changes made in this repository by **Songhua Hou ([@SonghuaHou](https://github.com/SonghuaHou))** on top of the original open-source *AI Source Scraper* by **Janna Joceli Omena** ([upstream](https://github.com/jannajoceli/ai-source-scraper)), using the upstream **v1.7.0** release as the baseline. They are **not** releases by the original author. Earlier entries (v1.2.0, v1.1.0) are inherited from the upstream project; the original MIT license and author credit are preserved in `LICENSE`.
 
+## v1.8.1 — 2026-12 (modified build, not an upstream release)
+
+### Added
+- **Three additional prompt-framing values**: `casual`, `serious` and `clinical` alongside
+  `underspecified`, `program`, `anti_program` and `ambiguous`. They are available in the
+  floating panel's **Framing** dropdown and accepted anywhere `prompt_framing` is set
+  (panel, console `scan()` metadata, userscript and console builds). No field or schema
+  change: the values are recorded in the existing `prompt_framing` column.
+
+### Changed
+- Version bumped to **1.8.1** across `src/core.js`, all generated userscript/console
+  builds, the browser extension (`manifest.json`, `content.js`) and package metadata.
+
 ## v1.8.0 — 2026-11 (modified build, not an upstream release)
 
 ### Added

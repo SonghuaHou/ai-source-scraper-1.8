@@ -1,8 +1,8 @@
 # AI Source Scraper — Quick Start
 
-This guide covers the v1.8 userscript: it captures the full AI answer, every visible citation and source metadata on **Claude, Gemini, ChatGPT and DeepSeek**, records the run's methodological metadata, and exports CSV/JSON with a manual-verification view.
+This guide covers the v1.8.1 userscript: it captures the full AI answer, every visible citation and source metadata on **Claude, Gemini, ChatGPT and DeepSeek**, records the run's methodological metadata, and exports CSV/JSON with a manual-verification view.
 
-> This guide documents the **modified v1.8 build** in this repository, based on Janna Joceli Omena's original *AI Source Scraper* (upstream v1.7.0). See the [README](../README.md) for details and credits.
+> This guide documents the **modified v1.8.1 build** in this repository, based on Janna Joceli Omena's original *AI Source Scraper* (upstream v1.7.0). See the [README](../README.md) for details and credits.
 
 ## 1. Open an AI search response
 
@@ -17,7 +17,7 @@ In the floating panel, in this order:
 1. **Capture mode**: `Longitudinal` or `Comparative`
 2. **Label**: `{topic}_{prompt_id}_{thread_state}`, e.g. `medium_m1_warm`
 3. **Prompt ID**: `p0` / `m1` — filled from the label if left empty
-4. **Framing**: `Underspecified` / `Program` / `Anti-program` / `Ambiguous`
+4. **Framing**: `Underspecified` / `Program` / `Anti-program` / `Ambiguous` / `Casual` / `Serious` / `Clinical`
 5. **Prompt**: `Isolated` / `Initial` / `Follow-up`
 6. **Search**: `AI search` / `Agentic AI search`
 7. **Note**: optional fieldwork observation

@@ -1,4 +1,4 @@
-/* AI Source Scraper v1.8.0 — console BUFFERED build (paste once, scan many, download once)
+/* AI Source Scraper v1.8.1 — console BUFFERED build (paste once, scan many, download once)
    ---------------------------------------------------------------------------------
    1. Paste this whole block ONCE into the DevTools console (Mac: Option+Cmd+J).
    2. Open the answer + its source panel, then run one of:
@@ -38,7 +38,7 @@
 var AISC = (function () {
   'use strict';
 
-  var VERSION = '1.8.0';
+  var VERSION = '1.8.1';
 
   /* ---------------------------------------------------------------- config */
 

@@ -19,7 +19,7 @@
 var AISC = (function () {
   'use strict';
 
-  var VERSION = '1.8.0';
+  var VERSION = '1.8.1';
 
   /* ---------------------------------------------------------------- config */
 

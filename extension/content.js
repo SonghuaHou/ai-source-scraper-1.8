@@ -1,4 +1,4 @@
-// AI Source Scraper — Chrome extension v1.8.0.
+// AI Source Scraper — Chrome extension v1.8.1.
 // GENERATED from ai-source-scraper.user.js. Edit src/ and run `npm run build && node build-extension.js`.
 /* Userscript — GENERATED FILE. Edit src/ and run `npm run build`; changes here are overwritten. */
 (function () {
@@ -25,7 +25,7 @@
 var AISC = (function () {
   'use strict';
 
-  var VERSION = '1.8.0';
+  var VERSION = '1.8.1';
 
   /* ---------------------------------------------------------------- config */
 
@@ -1402,7 +1402,8 @@ if (typeof window !== 'undefined') window.AISC = AISC;
       row('Prompt ID', el('input', { id: 'ass-prompt', placeholder: 'p0 / m1 (optional)', type: 'text' })),
       row('Framing', select('ass-framing', [
         ['', '(not set)'], ['underspecified', 'Underspecified'], ['program', 'Program'],
-        ['anti_program', 'Anti-program'], ['ambiguous', 'Ambiguous']
+        ['anti_program', 'Anti-program'], ['ambiguous', 'Ambiguous'],
+        ['casual', 'Casual'], ['serious', 'Serious'], ['clinical', 'Clinical']
       ], '')),
       row('Prompt', select('ass-condition', [
         ['isolated', 'Isolated'], ['initial', 'Initial'], ['follow_up', 'Follow-up']

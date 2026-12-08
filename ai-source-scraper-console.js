@@ -1,4 +1,4 @@
-/* AI Source Scraper v1.8.0 — console ONE-SHOT build
+/* AI Source Scraper v1.8.1 — console ONE-SHOT build
    ---------------------------------------------------------------------------------
    Paste into the DevTools console with the answer and its source panel open.
    It scans once and downloads CSV + JSON + a verification report for that run.
@@ -30,7 +30,7 @@
 var AISC = (function () {
   'use strict';
 
-  var VERSION = '1.8.0';
+  var VERSION = '1.8.1';
 
   /* ---------------------------------------------------------------- config */
 

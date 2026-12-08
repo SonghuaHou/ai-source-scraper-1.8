@@ -184,7 +184,8 @@
       row('Prompt ID', el('input', { id: 'ass-prompt', placeholder: 'p0 / m1 (optional)', type: 'text' })),
       row('Framing', select('ass-framing', [
         ['', '(not set)'], ['underspecified', 'Underspecified'], ['program', 'Program'],
-        ['anti_program', 'Anti-program'], ['ambiguous', 'Ambiguous']
+        ['anti_program', 'Anti-program'], ['ambiguous', 'Ambiguous'],
+        ['casual', 'Casual'], ['serious', 'Serious'], ['clinical', 'Clinical']
       ], '')),
       row('Prompt', select('ass-condition', [
         ['isolated', 'Isolated'], ['initial', 'Initial'], ['follow_up', 'Follow-up']

@@ -1,8 +1,8 @@
 {
   "name": "ai-source-scraper",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "private": true,
-  "description": "Modified version (v1.8.0) of the original AI Source Scraper by Janna Joceli Omena (https://github.com/jannajoceli/ai-source-scraper): captures AI answers, citations and source metadata across Claude, Gemini, ChatGPT and DeepSeek for longitudinal source analysis.",
+  "description": "Modified version (v1.8.1) of the original AI Source Scraper by Janna Joceli Omena (https://github.com/jannajoceli/ai-source-scraper): captures AI answers, citations and source metadata across Claude, Gemini, ChatGPT and DeepSeek for longitudinal source analysis.",
   "scripts": {
     "build": "node build.js",
     "test": "node tests/core.test.js"
